@@ -1,4 +1,3 @@
-import { img } from "motion/react-client";
 import React from "react";
 import Animated from "../components/Animated";
 import { ArrowRight } from "lucide-react";
